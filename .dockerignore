@@ -1,0 +1,12 @@
+.git
+.gitignore
+**/.venv
+**/node_modules
+**/dist
+**/__pycache__
+backend/data
+backend/.env
+*.md
+!README.md
+agent-transcripts
+.cursor

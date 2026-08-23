@@ -1,0 +1,25 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-dotenv==1.0.1
+pydantic==2.9.2
+python-multipart==0.0.12
+
+# Agent framework
+langchain==0.3.27
+langchain-core==0.3.79
+langgraph==0.2.62
+langchain-openai==0.2.14
+langchain-anthropic==0.3.0
+langchain-groq==0.3.8
+groq>=0.37.0
+langchain-community==0.3.29
+langchain-text-splitters==0.3.11
+
+# Vector store + local embeddings (ONNX, no torch)
+langchain-qdrant==0.2.0
+qdrant-client==1.12.1
+fastembed==0.4.2
+
+# Document extraction
+pypdf==5.1.0
+python-docx==1.1.2
